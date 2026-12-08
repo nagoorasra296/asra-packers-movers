@@ -1,0 +1,1260 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASRA PACKERS & MOVERS | Safe, Fast & Reliable Relocation</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: 'var(--brand-primary-light, #1e3a8a)',
+                            900: 'var(--brand-primary, #0f172a)',
+                            950: 'var(--brand-primary-dark, #090e1a)',
+                        },
+                        brandOrange: {
+                            500: 'var(--brand-accent, #f97316)',
+                            600: 'var(--brand-accent-dark, #ea580c)',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root {
+            --brand-primary: #0f172a;
+            --brand-primary-light: #1e3a8a;
+            --brand-primary-dark: #090e1a;
+            --brand-accent: #f97316;
+            --brand-accent-dark: #ea580c;
+        }
+        body.theme-emerald {
+            --brand-primary: #064e3b;
+            --brand-primary-light: #047857;
+            --brand-primary-dark: #022c22;
+            --brand-accent: #eab308;
+            --brand-accent-dark: #ca8a04;
+        }
+        body.theme-crimson {
+            --brand-primary: #4c0519;
+            --brand-primary-light: #881337;
+            --brand-primary-dark: #2c020e;
+            --brand-accent: #f59e0b;
+            --brand-accent-dark: #d97706;
+        }
+        /* Override Tailwind orange utilities dynamically when theme changes */
+        body.theme-emerald .bg-orange-500, body.theme-emerald .hover\:bg-orange-500:hover { background-color: #eab308 !important; color: #022c22 !important; }
+        body.theme-emerald .hover\:bg-orange-600:hover { background-color: #ca8a04 !important; }
+        body.theme-emerald .text-orange-500, body.theme-emerald .text-orange-600 { color: #059669 !important; }
+        body.theme-emerald .text-orange-400 { color: #facc15 !important; }
+        body.theme-emerald .border-orange-500 { border-color: #059669 !important; }
+        body.theme-emerald .bg-orange-50 { background-color: #ecfdf5 !important; }
+
+        body.theme-crimson .bg-orange-500, body.theme-crimson .hover\:bg-orange-500:hover { background-color: #e11d48 !important; }
+        body.theme-crimson .hover\:bg-orange-600:hover { background-color: #be123c !important; }
+        body.theme-crimson .text-orange-500, body.theme-crimson .text-orange-600 { color: #e11d48 !important; }
+        body.theme-crimson .text-orange-400 { color: #fbbf24 !important; }
+        body.theme-crimson .border-orange-500 { border-color: #e11d48 !important; }
+        body.theme-crimson .bg-orange-50 { background-color: #fff1f2 !important; }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-orange-500 selection:text-white">
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 flex items-center justify-center text-orange-500 shadow-md group-hover:bg-orange-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-truck-fast text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xl font-extrabold tracking-tight text-navy-900 leading-none">ASRA</span>
+                        <span class="block text-[11px] font-bold tracking-widest text-orange-600 uppercase mt-0.5">PACKERS & MOVERS</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-6">
+                    <a href="#home" data-i18n="nav_home" class="text-sm font-semibold text-slate-700 hover:text-orange-600 transition-colors">Home</a>
+                    <a href="#services" data-i18n="nav_services" class="text-sm font-semibold text-slate-700 hover:text-orange-600 transition-colors">Services</a>
+                    <a href="#gallery" data-i18n="nav_gallery" class="text-sm font-semibold text-slate-700 hover:text-orange-600 transition-colors">Gallery</a>
+                    <a href="#estimator" data-i18n="nav_estimator" class="text-sm font-semibold text-slate-700 hover:text-orange-600 transition-colors">Cost Estimator</a>
+                    <a href="#location-map" data-i18n="nav_location" class="text-sm font-semibold text-slate-700 hover:text-orange-600 transition-colors">Location</a>
+                </nav>
+
+                <!-- Theme Switcher, Tamil Toggle, CTA & Mobile Menu Toggle -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Color Theme Dots -->
+                    <div class="flex items-center gap-1.5 bg-slate-100 px-2.5 py-1.5 rounded-xl border border-slate-200" title="Change Theme Color">
+                        <button type="button" data-theme="default" aria-label="Navy Orange Theme" class="theme-btn w-4 h-4 rounded-full bg-[#0f172a] ring-2 ring-orange-500 ring-offset-1 transition"></button>
+                        <button type="button" data-theme="emerald" aria-label="Emerald Gold Theme" class="theme-btn w-4 h-4 rounded-full bg-[#064e3b] hover:scale-110 transition"></button>
+                        <button type="button" data-theme="crimson" aria-label="Crimson Gold Theme" class="theme-btn w-4 h-4 rounded-full bg-[#881337] hover:scale-110 transition"></button>
+                    </div>
+
+                    <!-- Language Toggle (English / தமிழ்) -->
+                    <button id="langToggleBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 text-xs font-extrabold border border-slate-200 transition">
+                        <i class="fa-solid fa-language text-orange-600 text-sm"></i>
+                        <span id="langToggleText">தமிழ்</span>
+                    </button>
+
+                    <a href="#quote-form" class="hidden sm:inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow-md shadow-orange-500/25 transition-all transform hover:-translate-y-0.5">
+                        <span data-i18n="nav_quote">Get Free Quote</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                    <!-- Mobile Hamburger Button -->
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#home" data-i18n="nav_home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-orange-50 hover:text-orange-600">Home</a>
+            <a href="#services" data-i18n="nav_services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-orange-50 hover:text-orange-600">Services</a>
+            <a href="#gallery" data-i18n="nav_gallery" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-orange-50 hover:text-orange-600">Gallery</a>
+            <a href="#estimator" data-i18n="nav_estimator" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-orange-50 hover:text-orange-600">Cost Estimator</a>
+            <a href="#location-map" data-i18n="nav_location" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-orange-50 hover:text-orange-600">Location</a>
+            <div class="pt-2">
+                <a href="#quote-form" data-i18n="nav_quote" class="mobile-nav-link block w-full text-center bg-orange-500 text-white font-bold py-3 rounded-xl shadow">Get Free Quote</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION & QUOTE FORM ==================== -->
+    <section id="home" class="relative bg-navy-900 text-white overflow-hidden">
+        <!-- Subtle Background Pattern Overlay -->
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#f97316_1.5px,transparent_1.5px)] [background-size:24px_24px]"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-orange-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Headline & Trust Badges -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-orange-400 text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-award"></i>
+                        <span data-i18n="hero_badge">Madurai's Trusted Relocation Partner • ASRA PAKERS MOVERS</span>
+                    </div>
+                    
+                    <h1 data-i18n="hero_title" class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Stress-Free Shifting, <span class="text-orange-500">Delivered Safely</span> to Your New Doorstep.
+                    </h1>
+                    
+                    <p data-i18n="hero_subtitle" class="text-slate-300 text-lg sm:text-xl max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        From multi-layer protective packing to GPS-tracked transport, <strong>ASRA PACKERS & MOVERS</strong> ensures zero-damage home, office, and vehicle relocation across Tamil Nadu & India.
+                    </p>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+                        <div class="flex items-center justify-center lg:justify-start gap-3 bg-white/5 border border-white/10 p-3.5 rounded-2xl">
+                            <div class="w-10 h-10 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-shield-halved text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="font-bold text-sm text-white">100% Safe & Insured</p>
+                                <p class="text-xs text-slate-400">Transit protection</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-center lg:justify-start gap-3 bg-white/5 border border-white/10 p-3.5 rounded-2xl">
+                            <div class="w-10 h-10 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-clock text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="font-bold text-sm text-white">On-Time Delivery</p>
+                                <p class="text-xs text-slate-400">Guaranteed schedules</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-center lg:justify-start gap-3 bg-white/5 border border-white/10 p-3.5 rounded-2xl">
+                            <div class="w-10 h-10 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-headset text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="font-bold text-sm text-white">24/7 Support</p>
+                                <p class="text-xs text-slate-400">Dedicated move manager</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Stats Row -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-8 pt-4 border-t border-white/10 text-sm">
+                        <div>
+                            <span class="block text-2xl font-extrabold text-white">12,500+</span>
+                            <span class="text-slate-400">Happy Families Shifted</span>
+                        </div>
+                        <div class="h-8 w-px bg-white/15 hidden sm:block"></div>
+                        <div>
+                            <span class="block text-2xl font-extrabold text-white">4.9/5 <i class="fa-solid fa-star text-orange-400 text-base"></i></span>
+                            <span class="text-slate-400">Customer Rating</span>
+                        </div>
+                        <div class="h-8 w-px bg-white/15 hidden sm:block"></div>
+                        <div>
+                            <span class="block text-2xl font-extrabold text-white">150+</span>
+                            <span class="text-slate-400">Cities Covered</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Instant Moving Quote Request Form -->
+                <div id="quote-form" class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl border border-slate-100">
+                        <div class="mb-6">
+                            <span data-i18n="form_badge" class="inline-block px-3 py-1 rounded-lg bg-orange-100 text-orange-700 text-xs font-bold uppercase tracking-wide mb-2">Free Pre-Move Survey</span>
+                            <h2 data-i18n="form_title" class="text-2xl font-extrabold text-navy-900">Get an Instant Moving Quote</h2>
+                            <p data-i18n="form_desc" class="text-sm text-slate-500 mt-1">Fill in your details and get a callback within 15 minutes.</p>
+                        </div>
+
+                        <form id="instantQuoteForm" class="space-y-4">
+                            <!-- Pickup & Drop Cities -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="pickupCity" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Pickup City *</label>
+                                    <div class="relative">
+                                        <i class="fa-solid fa-location-dot absolute left-3.5 top-3.5 text-orange-500 text-sm"></i>
+                                        <input type="text" id="pickupCity" required placeholder="e.g., Chennai / Madurai"
+                                            class="w-full pl-9 pr-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium focus:outline-none focus:ring-2 focus:ring-orange-500 focus:bg-white transition">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label for="dropCity" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Drop City *</label>
+                                    <div class="relative">
+                                        <i class="fa-solid fa-map-pin absolute left-3.5 top-3.5 text-navy-800 text-sm"></i>
+                                        <input type="text" id="dropCity" required placeholder="e.g., Bengaluru / Coimbatore"
+                                            class="w-full pl-9 pr-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium focus:outline-none focus:ring-2 focus:ring-orange-500 focus:bg-white transition">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Move Type Selector -->
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Move Type *</label>
+                                <div class="grid grid-cols-3 gap-2.5">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="moveType" value="Home Shifting" checked class="peer sr-only">
+                                        <div class="text-center py-2.5 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-600 peer-checked:bg-navy-900 peer-checked:text-white peer-checked:border-navy-900 transition">
+                                            <i class="fa-solid fa-house block text-sm mb-1"></i>
+                                            Home
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="moveType" value="Office Relocation" class="peer sr-only">
+                                        <div class="text-center py-2.5 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-600 peer-checked:bg-navy-900 peer-checked:text-white peer-checked:border-navy-900 transition">
+                                            <i class="fa-solid fa-building block text-sm mb-1"></i>
+                                            Office
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="moveType" value="Vehicle Transport" class="peer sr-only">
+                                        <div class="text-center py-2.5 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-600 peer-checked:bg-navy-900 peer-checked:text-white peer-checked:border-navy-900 transition">
+                                            <i class="fa-solid fa-car block text-sm mb-1"></i>
+                                            Vehicle
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Shifting Date & Phone Number -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="shiftDate" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Shifting Date *</label>
+                                    <input type="date" id="shiftDate" required
+                                        class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium focus:outline-none focus:ring-2 focus:ring-orange-500 focus:bg-white transition">
+                                </div>
+                                <div>
+                                    <label for="phoneNumber" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Phone Number *</label>
+                                    <div class="relative">
+                                        <span class="absolute left-3.5 top-2.5 text-slate-500 text-sm font-semibold">+91</span>
+                                        <input type="tel" id="phoneNumber" required pattern="[0-9]{10}" maxlength="10" placeholder="98765 43210"
+                                            class="w-full pl-12 pr-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium focus:outline-none focus:ring-2 focus:ring-orange-500 focus:bg-white transition">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="w-full bg-orange-500 hover:bg-orange-600 active:scale-[0.99] text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-orange-500/30 transition-all flex items-center justify-center gap-2 text-base mt-2">
+                                <span data-i18n="form_btn">Calculate & Request Free Quote</span>
+                                <i class="fa-solid fa-paper-plane text-sm"></i>
+                            </button>
+
+                            <p class="text-[11px] text-center text-slate-400 flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-lock text-emerald-500"></i>
+                                <span>No spam. Your details are 100% secure with ASRA Packers & Movers.</span>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span data-i18n="srv_badge" class="text-orange-600 font-bold text-xs uppercase tracking-widest">Our Core Services</span>
+                <h2 data-i18n="srv_title" class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">End-to-End Relocation Solutions</h2>
+                <p data-i18n="srv_desc" class="text-slate-600 mt-3 text-base sm:text-lg">
+                    Whether you are moving across Madurai or across the country, ASRA PACKERS & MOVERS handles every item with specialized care.
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="group bg-slate-50 hover:bg-white rounded-3xl p-8 border border-slate-200/80 hover:border-orange-200 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-navy-900 text-orange-400 group-hover:bg-orange-500 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Home Relocation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                        Complete household shifting for 1 BHK to luxury villas. Fragile glassware, electronics, and heavy furniture are cushioned with 3-layer bubble & corrugated wraps.
+                    </p>
+                    <a href="#quote-form" class="inline-flex items-center gap-1.5 text-sm font-bold text-orange-600 group-hover:translate-x-1 transition-transform">
+                        <span>Book Home Shift</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group bg-slate-50 hover:bg-white rounded-3xl p-8 border border-slate-200/80 hover:border-orange-200 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-navy-900 text-orange-400 group-hover:bg-orange-500 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                        <i class="fa-solid fa-building-user"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Office Shifting</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                        Zero-downtime corporate relocation. Systematic labeling of IT servers, workstations, confidential files, and conference furniture for rapid Monday morning setup.
+                    </p>
+                    <a href="#quote-form" class="inline-flex items-center gap-1.5 text-sm font-bold text-orange-600 group-hover:translate-x-1 transition-transform">
+                        <span>Book Office Move</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group bg-slate-50 hover:bg-white rounded-3xl p-8 border border-slate-200/80 hover:border-orange-200 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-navy-900 text-orange-400 group-hover:bg-orange-500 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                        <i class="fa-solid fa-car-side"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Car & Bike Transport</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                        Scratch-free door-to-door vehicle relocation using specialized enclosed car carriers and hydraulic bike wheel-locks with real-time GPS tracking.
+                    </p>
+                    <a href="#quote-form" class="inline-flex items-center gap-1.5 text-sm font-bold text-orange-600 group-hover:translate-x-1 transition-transform">
+                        <span>Ship Your Vehicle</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="group bg-slate-50 hover:bg-white rounded-3xl p-8 border border-slate-200/80 hover:border-orange-200 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-navy-900 text-orange-400 group-hover:bg-orange-500 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                        <i class="fa-solid fa-box-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Packing & Unpacking</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                        Premium waterproof lamination, heavy-duty cartons, foam sheets, and wooden crating—followed by careful unpacking and furniture re-assembly at destination.
+                    </p>
+                    <a href="#quote-form" class="inline-flex items-center gap-1.5 text-sm font-bold text-orange-600 group-hover:translate-x-1 transition-transform">
+                        <span>Request Packing Team</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="group bg-slate-50 hover:bg-white rounded-3xl p-8 border border-slate-200/80 hover:border-orange-200 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-navy-900 text-orange-400 group-hover:bg-orange-500 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                        <i class="fa-solid fa-warehouse"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Warehousing & Storage</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                        Clean, pest-free, CCTV-monitored short-term and long-term storage facilities for household goods or commercial inventory with flexible monthly plans.
+                    </p>
+                    <a href="#quote-form" class="inline-flex items-center gap-1.5 text-sm font-bold text-orange-600 group-hover:translate-x-1 transition-transform">
+                        <span>Explore Storage</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 6: Value Highlight Card -->
+                <div class="bg-navy-900 text-white rounded-3xl p-8 flex flex-col justify-between shadow-xl relative overflow-hidden">
+                    <div class="absolute -right-8 -bottom-8 text-white/5 text-9xl pointer-events-none">
+                        <i class="fa-solid fa-truck-moving"></i>
+                    </div>
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-orange-500/20 text-orange-400 text-xs font-bold uppercase mb-4">IBA Approved Standards</span>
+                        <h3 class="text-2xl font-extrabold mb-3">Need a Custom Relocation Plan?</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Talk directly with our senior logistics coordinator for tailored bulk shifting, single-item courier, or transit insurance quotes.
+                        </p>
+                    </div>
+                    <div class="pt-6">
+                        <a href="tel:+919025536577" class="inline-flex items-center justify-center w-full gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold py-3.5 px-5 rounded-xl transition">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <span>Call +91 90255 36577</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PHOTO GALLERY SECTION ==================== -->
+    <section id="gallery" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span data-i18n="gal_badge" class="text-orange-600 font-bold text-xs uppercase tracking-widest">Our Work in Action</span>
+                    <h2 data-i18n="gal_title" class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Packing, Fleet & Shifting Gallery</h2>
+                    <p data-i18n="gal_desc" class="text-slate-600 mt-2 max-w-2xl">Take a look at our multi-layer bubble wrapping, closed-body container trucks, and trained relocation crew in Madurai.</p>
+                </div>
+                <!-- Category Filter Pills -->
+                <div class="flex flex-wrap gap-2" id="galleryFilters">
+                    <button type="button" data-filter="all" class="gal-filter active px-4 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white transition">All Photos</button>
+                    <button type="button" data-filter="packing" class="gal-filter px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-orange-500 transition">Safe Packing</button>
+                    <button type="button" data-filter="fleet" class="gal-filter px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-orange-500 transition">Container Trucks</button>
+                    <button type="button" data-filter="vehicle" class="gal-filter px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-orange-500 transition">Car & Bike Shift</button>
+                </div>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="galleryGrid">
+                <!-- Photo 1 -->
+                <div data-category="packing" class="gal-item group relative rounded-3xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md cursor-pointer" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/f97316?text=Home+Packing+Boxes'"
+                         alt="Corrugated Box Packing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-xs font-bold text-orange-400 uppercase tracking-wider">Household Packing</span>
+                        <h3 class="text-white font-bold text-lg mt-0.5">Heavy-Duty Corrugated Carton Packing</h3>
+                    </div>
+                </div>
+
+                <!-- Photo 2 -->
+                <div data-category="fleet" class="gal-item group relative rounded-3xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md cursor-pointer" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/f97316?text=Closed+Container+Fleet'"
+                         alt="Closed Container Truck" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-xs font-bold text-orange-400 uppercase tracking-wider">Transport Fleet</span>
+                        <h3 class="text-white font-bold text-lg mt-0.5">Weather-Proof Closed Container Trucks</h3>
+                    </div>
+                </div>
+
+                <!-- Photo 3 -->
+                <div data-category="packing" class="gal-item group relative rounded-3xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md cursor-pointer" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/f97316?text=Warehouse+Storage'"
+                         alt="Safe Loading & Warehousing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-xs font-bold text-orange-400 uppercase tracking-wider">Loading & Storage</span>
+                        <h3 class="text-white font-bold text-lg mt-0.5">Systematic Inventory & Safe Warehousing</h3>
+                    </div>
+                </div>
+
+                <!-- Photo 4 -->
+                <div data-category="vehicle" class="gal-item group relative rounded-3xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md cursor-pointer" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/f97316?text=Car+Carrier+Service'"
+                         alt="Car Relocation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-xs font-bold text-orange-400 uppercase tracking-wider">Vehicle Transport</span>
+                        <h3 class="text-white font-bold text-lg mt-0.5">Scratch-Free Door-to-Door Car Shifting</h3>
+                    </div>
+                </div>
+
+                <!-- Photo 5 -->
+                <div data-category="packing" class="gal-item group relative rounded-3xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md cursor-pointer" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/f97316?text=Furniture+Bubble+Wrap'"
+                         alt="Furniture Wrapping" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-xs font-bold text-orange-400 uppercase tracking-wider">Furniture Protection</span>
+                        <h3 class="text-white font-bold text-lg mt-0.5">3-Layer Bubble & Stretch Film Lamination</h3>
+                    </div>
+                </div>
+
+                <!-- Photo 6 -->
+                <div data-category="fleet" class="gal-item group relative rounded-3xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md cursor-pointer" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/f97316?text=Office+Relocation'"
+                         alt="Office Shifting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-xs font-bold text-orange-400 uppercase tracking-wider">Corporate Shifting</span>
+                        <h3 class="text-white font-bold text-lg mt-0.5">IT & Commercial Office Relocation</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE COST ESTIMATOR ==================== -->
+    <section id="estimator" class="py-20 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-orange-600 font-bold text-xs uppercase tracking-widest">Transparent Pricing</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Instant Moving Cost Estimator</h2>
+                <p class="text-slate-600 mt-2">Select your move size and distance type to get an immediate ballpark estimate with zero hidden fees.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    
+                    <!-- Left Controls -->
+                    <div class="lg:col-span-7 p-6 sm:p-10 space-y-8">
+                        <!-- Step 1: Select Move Size -->
+                        <div>
+                            <label class="block text-sm font-extrabold text-navy-900 uppercase tracking-wide mb-3">
+                                1. Select Property / Move Size
+                            </label>
+                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3" id="sizeOptions">
+                                <button type="button" data-size="1bhk" class="size-btn active p-3.5 rounded-2xl border-2 border-orange-500 bg-orange-50 text-navy-900 font-bold text-sm text-left transition">
+                                    <i class="fa-solid fa-bed text-orange-500 block mb-1 text-base"></i>
+                                    1 BHK Home
+                                </button>
+                                <button type="button" data-size="2bhk" class="size-btn p-3.5 rounded-2xl border-2 border-slate-200 hover:border-orange-300 bg-white text-slate-700 font-bold text-sm text-left transition">
+                                    <i class="fa-solid fa-house text-slate-400 block mb-1 text-base"></i>
+                                    2 BHK Home
+                                </button>
+                                <button type="button" data-size="3bhk" class="size-btn p-3.5 rounded-2xl border-2 border-slate-200 hover:border-orange-300 bg-white text-slate-700 font-bold text-sm text-left transition">
+                                    <i class="fa-solid fa-house-chimney text-slate-400 block mb-1 text-base"></i>
+                                    3 BHK Home
+                                </button>
+                                <button type="button" data-size="villa" class="size-btn p-3.5 rounded-2xl border-2 border-slate-200 hover:border-orange-300 bg-white text-slate-700 font-bold text-sm text-left transition">
+                                    <i class="fa-solid fa-archway text-slate-400 block mb-1 text-base"></i>
+                                    4+ BHK / Villa
+                                </button>
+                                <button type="button" data-size="office" class="size-btn p-3.5 rounded-2xl border-2 border-slate-200 hover:border-orange-300 bg-white text-slate-700 font-bold text-sm text-left transition">
+                                    <i class="fa-solid fa-briefcase text-slate-400 block mb-1 text-base"></i>
+                                    Office Setup
+                                </button>
+                                <button type="button" data-size="vehicle" class="size-btn p-3.5 rounded-2xl border-2 border-slate-200 hover:border-orange-300 bg-white text-slate-700 font-bold text-sm text-left transition">
+                                    <i class="fa-solid fa-car text-slate-400 block mb-1 text-base"></i>
+                                    Car / Bike Only
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Distance Type -->
+                        <div>
+                            <label class="block text-sm font-extrabold text-navy-900 uppercase tracking-wide mb-3">
+                                2. Select Distance Type
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="distanceOptions">
+                                <button type="button" data-dist="local" class="dist-btn active flex items-center gap-3 p-4 rounded-2xl border-2 border-orange-500 bg-orange-50 text-navy-900 font-bold text-sm transition">
+                                    <div class="w-9 h-9 rounded-xl bg-orange-500 text-white flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-city"></i>
+                                    </div>
+                                    <div class="text-left">
+                                        <span class="block">Local City Shift</span>
+                                        <span class="text-xs font-normal text-slate-500">Within same city (up to 40 km)</span>
+                                    </div>
+                                </button>
+
+                                <button type="button" data-dist="intercity" class="dist-btn flex items-center gap-3 p-4 rounded-2xl border-2 border-slate-200 hover:border-orange-300 bg-white text-slate-700 font-bold text-sm transition">
+                                    <div class="w-9 h-9 rounded-xl bg-slate-100 text-slate-600 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-road"></i>
+                                    </div>
+                                    <div class="text-left">
+                                        <span class="block">Intercity / Domestic</span>
+                                        <span class="text-xs font-normal text-slate-500">City-to-city highway transit</span>
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Optional Add-on Checkbox -->
+                        <div class="pt-2">
+                            <label class="inline-flex items-center gap-3 cursor-pointer select-none">
+                                <input type="checkbox" id="includePacking" checked class="w-5 h-5 rounded text-orange-500 focus:ring-orange-500 border-slate-300">
+                                <span class="text-sm font-semibold text-slate-700">Include Multi-Layer Packing Materials & Loading/Unloading Labor</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Right Result Card -->
+                    <div class="lg:col-span-5 bg-navy-900 text-white p-8 sm:p-10 flex flex-col justify-between">
+                        <div>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-orange-400 text-xs font-bold uppercase mb-4">
+                                <i class="fa-solid fa-calculator"></i>
+                                <span>Estimated Shifting Cost</span>
+                            </div>
+                            
+                            <p id="estimateLabel" class="text-slate-300 text-sm font-medium">1 BHK Home • Local City Shift</p>
+                            
+                            <div class="my-4">
+                                <span id="estimateRange" class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">₹4,500 – ₹7,500</span>
+                                <span class="block text-xs text-slate-400 mt-1.5">*Inclusive of standard transport & labor</span>
+                            </div>
+
+                            <ul class="space-y-2.5 text-xs text-slate-300 border-t border-white/10 pt-5 mt-5">
+                                <li class="flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                                    <span>Dedicated Closed-Body Container Truck</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                                    <span>Trained Uniformed Packing Crew</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                                    <span>No Hidden Toll or Unloading Surprises</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-8">
+                            <a href="#quote-form" class="block w-full text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-orange-500/25 transition">
+                                Lock This Price Now
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY US & 4-STEP PROCESS ==================== -->
+    <section id="why-us" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-orange-600 font-bold text-xs uppercase tracking-widest">How It Works</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">4 Simple Steps to a Smooth Move</h2>
+                <p class="text-slate-600 mt-3">Our streamlined workflow ensures complete transparency from the moment you request a quote until the last box is unpacked.</p>
+            </div>
+
+            <!-- 4 Steps Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+                <!-- Step 1 -->
+                <div class="relative bg-slate-50 rounded-3xl p-7 border border-slate-200/80 text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-orange-500 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-5 shadow-md shadow-orange-500/30">
+                        01
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Book Free Survey</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Share your inventory via call or video survey and receive a fixed, transparent quotation.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative bg-slate-50 rounded-3xl p-7 border border-slate-200/80 text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-orange-400 font-extrabold text-lg flex items-center justify-center mx-auto mb-5 shadow-md">
+                        02
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Safe Packing</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Our team arrives on time with bubble wraps, sturdy boxes, and edge guards to pack everything securely.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative bg-slate-50 rounded-3xl p-7 border border-slate-200/80 text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-orange-400 font-extrabold text-lg flex items-center justify-center mx-auto mb-5 shadow-md">
+                        03
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Secure Transit</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Weather-proof GPS-enabled carriers transport your goods safely with live status updates.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative bg-slate-50 rounded-3xl p-7 border border-slate-200/80 text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-600 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-5 shadow-md shadow-emerald-600/30">
+                        04
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Unpacking & Setup</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Careful unloading, unpacking, and re-assembling beds, wardrobes, and appliances in your new home.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Customer Testimonials -->
+            <div class="mt-24">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+                    <div>
+                        <span class="text-orange-600 font-bold text-xs uppercase tracking-widest">Customer Stories</span>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Trusted by Families & Businesses</h3>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-bold text-slate-700 bg-slate-100 px-4 py-2 rounded-xl">
+                        <i class="fa-brands fa-google text-orange-500"></i>
+                        <span>Rated 4.9 / 5 based on 1,400+ reviews</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Review 1 -->
+                    <div class="bg-slate-50 p-7 rounded-3xl border border-slate-200/80 flex flex-col justify-between">
+                        <div>
+                            <div class="flex text-orange-400 text-sm mb-4">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-700 text-sm leading-relaxed italic">
+                                "Shifted our 3 BHK house from Madurai to Chennai with ASRA PACKERS & MOVERS. Not a single glass item or wooden furniture had a scratch. Very polite and hardworking boys!"
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 mt-6 pt-4 border-t border-slate-200/60">
+                            <div class="w-10 h-10 rounded-full bg-navy-900 text-white font-bold flex items-center justify-center text-sm">RK</div>
+                            <div>
+                                <p class="text-sm font-bold text-navy-900">Karthikeyan R.</p>
+                                <p class="text-xs text-slate-500">Madurai → Chennai • 3 BHK</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="bg-slate-50 p-7 rounded-3xl border border-slate-200/80 flex flex-col justify-between">
+                        <div>
+                            <div class="flex text-orange-400 text-sm mb-4">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-700 text-sm leading-relaxed italic">
+                                "Best service by ASRA PAKERS MOVERS! We transported both our household items and Hyundai Creta to Bengaluru. Delivered right on schedule without any hidden charges."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 mt-6 pt-4 border-t border-slate-200/60">
+                            <div class="w-10 h-10 rounded-full bg-orange-500 text-white font-bold flex items-center justify-center text-sm">PS</div>
+                            <div>
+                                <p class="text-sm font-bold text-navy-900">Priya Sundaram</p>
+                                <p class="text-xs text-slate-500">Coimbatore → Bengaluru • Home + Car</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="bg-slate-50 p-7 rounded-3xl border border-slate-200/80 flex flex-col justify-between">
+                        <div>
+                            <div class="flex text-orange-400 text-sm mb-4">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-700 text-sm leading-relaxed italic">
+                                "We relocated our 35-seater IT office over the weekend. ASRA's team labeled every monitor and workstation properly, so we resumed work Monday morning smoothly."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 mt-6 pt-4 border-t border-slate-200/60">
+                            <div class="w-10 h-10 rounded-full bg-navy-800 text-white font-bold flex items-center justify-center text-sm">MA</div>
+                            <div>
+                                <p class="text-sm font-bold text-navy-900">Mohammed Arif</p>
+                                <p class="text-xs text-slate-500">Trichy • Corporate Office Shift</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GOOGLE MAP & OFFICE LOCATION SECTION ==================== -->
+    <section id="location-map" class="py-16 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <!-- Left Address & Direction Card -->
+                <div class="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-between bg-navy-900 text-white">
+                    <div class="space-y-5">
+                        <span class="inline-block px-3 py-1 rounded-full bg-orange-500/20 text-orange-400 text-xs font-bold uppercase tracking-wider">Visit Our Madurai Office</span>
+                        <h2 data-i18n="map_title" class="text-2xl sm:text-3xl font-extrabold">ASRA PACKERS & MOVERS</h2>
+                        <p data-i18n="map_desc" class="text-slate-300 text-sm leading-relaxed">
+                            Drop by our Anuppanadi branch in Madurai for in-person packing material inspection or direct booking consultation.
+                        </p>
+
+                        <div class="space-y-4 pt-3 text-sm">
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-9 h-9 rounded-xl bg-white/10 text-orange-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">Office Address</p>
+                                    <p class="text-slate-300">Anuppanadi, Madurai, Tamil Nadu - 625009</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-9 h-9 rounded-xl bg-white/10 text-orange-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">24/7 Helpline & WhatsApp</p>
+                                    <a href="tel:+919025536577" class="text-orange-400 font-bold hover:underline">+91 90255 36577</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-9 h-9 rounded-xl bg-white/10 text-orange-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">Email Inquiry</p>
+                                    <a href="mailto:nnagoor296@gmail.com" class="text-slate-300 hover:text-white">nnagoor296@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-8">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Anuppanadi+Madurai+Tamil+Nadu" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center w-full gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold py-3.5 px-5 rounded-xl shadow-lg transition">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                            <span data-i18n="map_btn">Open in Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Embedded Google Map -->
+                <div class="lg:col-span-7 min-h-[340px] sm:min-h-[420px] bg-slate-200 relative">
+                    <iframe
+                        title="ASRA PACKERS & MOVERS Anuppanadi Madurai Location"
+                        src="https://maps.google.com/maps?q=Anuppanadi,%20Madurai,%20Tamil%20Nadu&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                        class="w-full h-full absolute inset-0 border-0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer id="contact" class="bg-navy-950 text-slate-300 pt-16 pb-24 sm:pb-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Brand Info -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-orange-500 flex items-center justify-center text-white">
+                            <i class="fa-solid fa-truck-fast text-lg"></i>
+                        </div>
+                        <div>
+                            <span class="block text-lg font-extrabold text-white leading-none">ASRA</span>
+                            <span class="block text-[10px] font-bold tracking-widest text-orange-400 uppercase mt-0.5">PACKERS & MOVERS</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        ASRA PACKERS & MOVERS (ASRA PAKERS MOVERS) is a premier logistics and relocation company offering safe, insured, and affordable packing and moving services across India.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="#contact" aria-label="Facebook" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-orange-500 text-white flex items-center justify-center transition"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+                        <a href="#contact" aria-label="Instagram" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-orange-500 text-white flex items-center justify-center transition"><i class="fa-brands fa-instagram text-sm"></i></a>
+                        <a href="#contact" aria-label="WhatsApp" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-emerald-500 text-white flex items-center justify-center transition"><i class="fa-brands fa-whatsapp text-sm"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-orange-400 transition">Home</a></li>
+                        <li><a href="#services" class="hover:text-orange-400 transition">Relocation Services</a></li>
+                        <li><a href="#estimator" class="hover:text-orange-400 transition">Moving Cost Calculator</a></li>
+                        <li><a href="#why-us" class="hover:text-orange-400 transition">How It Works & Reviews</a></li>
+                        <li><a href="#quote-form" class="hover:text-orange-400 transition">Get Free Quote</a></li>
+                    </ul>
+                </div>
+
+                <!-- Major Service Areas -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">Major Service Hubs</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-angle-right text-orange-500 text-xs"></i> Chennai & Kanchipuram</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-angle-right text-orange-500 text-xs"></i> Madurai & Southern TN</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-angle-right text-orange-500 text-xs"></i> Coimbatore & Tiruppur</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-angle-right text-orange-500 text-xs"></i> Trichy & Salem</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-angle-right text-orange-500 text-xs"></i> Bengaluru, Hyderabad & Pan-India</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Details -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">Contact Us 24/7</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-orange-500 mt-1"></i>
+                            <span>Anuppanadi, Madurai, Tamil Nadu</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-orange-500"></i>
+                            <a href="tel:+919025536577" class="hover:text-white font-semibold">+91 90255 36577</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-orange-500"></i>
+                            <a href="mailto:nnagoor296@gmail.com" class="hover:text-white">nnagoor296@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>© 2026 ASRA PACKERS & MOVERS (ASRA PAKERS MOVERS). All Rights Reserved.</p>
+                <p>Safe Packing • Insured Transit • On-Time Delivery</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING WHATSAPP & CALL BUTTONS ==================== -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+        <!-- Call Button -->
+        <a href="tel:+919025536577" aria-label="Call Now"
+            class="w-13 h-13 p-3.5 rounded-full bg-navy-900 hover:bg-navy-800 text-white shadow-xl border border-white/15 flex items-center justify-center transition-transform hover:scale-110">
+            <i class="fa-solid fa-phone text-lg"></i>
+        </a>
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/919025536577?text=Hello%20ASRA%20PACKERS%20%26%20MOVERS%2C%20I%20need%20a%20moving%20quote." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+            class="w-13 h-13 p-3.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl shadow-emerald-500/30 flex items-center justify-center transition-transform hover:scale-110">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+    </div>
+
+    <!-- ==================== QUOTE CONFIRMATION MODAL ==================== -->
+    <div id="confirmationModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/75 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl text-center relative transform transition-all">
+            <div class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-5 text-3xl">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            
+            <h3 class="text-2xl font-extrabold text-navy-900">Quote Request Received!</h3>
+            <p class="text-sm text-slate-600 mt-2">
+                Thank you for choosing <strong>ASRA PACKERS & MOVERS</strong>. Our move coordinator will call you shortly with your best quote.
+            </p>
+
+            <!-- Summary Box -->
+            <div class="bg-slate-50 rounded-2xl p-4 my-5 text-left text-xs space-y-2 border border-slate-200">
+                <div class="flex justify-between">
+                    <span class="text-slate-500">Route:</span>
+                    <span id="modalRoute" class="font-bold text-navy-900">Chennai → Bengaluru</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-slate-500">Move Type:</span>
+                    <span id="modalType" class="font-bold text-navy-900">Home Shifting</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-slate-500">Shifting Date:</span>
+                    <span id="modalDate" class="font-bold text-navy-900">2026-12-15</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-slate-500">Contact Number:</span>
+                    <span id="modalPhone" class="font-bold text-orange-600">+91 9876543210</span>
+                </div>
+            </div>
+
+            <button id="closeModalBtn" class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-3 px-6 rounded-xl transition">
+                Done
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/90 backdrop-blur-sm p-4" onclick="closeLightbox(event)">
+        <div class="relative max-w-4xl w-full bg-navy-900 rounded-3xl overflow-hidden shadow-2xl border border-white/15">
+            <button type="button" onclick="closeLightbox(event, true)" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/60 hover:bg-orange-500 text-white flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <img id="lightboxImg" src="" alt="Gallery Preview" class="w-full max-h-[75vh] object-contain bg-black">
+            <div class="p-5 flex items-center justify-between text-white">
+                <div>
+                    <span id="lightboxTag" class="text-xs font-bold text-orange-400 uppercase tracking-wider">Category</span>
+                    <h4 id="lightboxCaption" class="text-lg font-bold">Photo Caption</h4>
+                </div>
+                <a href="#quote-form" onclick="closeLightbox(event, true)" class="px-4 py-2 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold transition">Book Service</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+    <script>
+        // Lightbox helper functions
+        function openLightbox(cardEl) {
+            const img = cardEl.querySelector('img');
+            const tag = cardEl.querySelector('span').textContent;
+            const title = cardEl.querySelector('h3').textContent;
+
+            document.getElementById('lightboxImg').src = img.src;
+            document.getElementById('lightboxTag').textContent = tag;
+            document.getElementById('lightboxCaption').textContent = title;
+
+            const lb = document.getElementById('lightboxModal');
+            lb.classList.remove('hidden');
+            lb.classList.add('flex');
+        }
+
+        function closeLightbox(e, force = false) {
+            const lb = document.getElementById('lightboxModal');
+            if (force || e.target === lb) {
+                lb.classList.add('hidden');
+                lb.classList.remove('flex');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // 0. Bilingual Dictionary (English & Tamil)
+            const translations = {
+                en: {
+                    nav_home: 'Home',
+                    nav_services: 'Services',
+                    nav_gallery: 'Gallery',
+                    nav_estimator: 'Cost Estimator',
+                    nav_location: 'Location',
+                    nav_quote: 'Get Free Quote',
+                    hero_badge: "Madurai's Trusted Relocation Partner • ASRA PAKERS MOVERS",
+                    hero_title: 'Stress-Free Shifting, <span class="text-orange-500">Delivered Safely</span> to Your New Doorstep.',
+                    hero_subtitle: 'From multi-layer protective packing to GPS-tracked transport, <strong>ASRA PACKERS & MOVERS</strong> ensures zero-damage home, office, and vehicle relocation across Tamil Nadu & India.',
+                    form_badge: 'Free Pre-Move Survey',
+                    form_title: 'Get an Instant Moving Quote',
+                    form_desc: 'Fill in your details and get a callback within 15 minutes.',
+                    form_btn: 'Calculate & Request Free Quote',
+                    srv_badge: 'Our Core Services',
+                    srv_title: 'End-to-End Relocation Solutions',
+                    srv_desc: 'Whether you are moving across Madurai or across the country, ASRA PACKERS & MOVERS handles every item with specialized care.',
+                    gal_badge: 'Our Work in Action',
+                    gal_title: 'Packing, Fleet & Shifting Gallery',
+                    gal_desc: 'Take a look at our multi-layer bubble wrapping, closed-body container trucks, and trained relocation crew in Madurai.',
+                    map_title: 'ASRA PACKERS & MOVERS',
+                    map_desc: 'Drop by our Anuppanadi branch in Madurai for in-person packing material inspection or direct booking consultation.',
+                    map_btn: 'Open in Google Maps'
+                },
+                ta: {
+                    nav_home: 'முகப்பு',
+                    nav_services: 'சேவைகள்',
+                    nav_gallery: 'புகைப்படங்கள்',
+                    nav_estimator: 'கட்டண மதிப்பீடு',
+                    nav_location: 'இருப்பிடம்',
+                    nav_quote: 'இலவச கொட்டேஷன்',
+                    hero_badge: 'மதுரையின் நம்பகமான பேக்கர்ஸ் & மூவர்ஸ் • ASRA PAKERS MOVERS',
+                    hero_title: 'கவலையில்லா வீடு மாற்றம், <span class="text-orange-500">பாதுகாப்பாக</span> உங்கள் புதிய வீட்டிற்கு.',
+                    hero_subtitle: 'உயர்தர பேக்கிங் முதல் பாதுகாப்பான கண்டெய்னர் லாரிகள் வரை, <strong>ASRA PACKERS & MOVERS</strong> தமிழ்நாடு மற்றும் இந்தியா முழுவதும் வீடு, அலுவலகம் மற்றும் வாகனங்களை சேதமின்றி மாற்றித் தருகிறது.',
+                    form_badge: 'இலவச முன்-ஆய்வு',
+                    form_title: 'உடனடி கட்டண விவரம் பெறுங்கள்',
+                    form_desc: 'உங்கள் விவரங்களை உள்ளிடவும், 15 நிமிடங்களில் எங்கள் குழு தொடர்பு கொள்ளும்.',
+                    form_btn: 'இலவச கொட்டேஷன் பெறுங்கள்',
+                    srv_badge: 'எங்கள் முக்கிய சேவைகள்',
+                    srv_title: 'முழுமையான இடமாற்ற சேவைகள்',
+                    srv_desc: 'மதுரைக்குள் வீடு மாறினாலும் சரி, வெளிமாநிலம் சென்றாலும் சரி, உங்கள் ஒவ்வொரு பொருளையும் நாங்கள் கவனத்துடன் கையாளுகிறோம்.',
+                    gal_badge: 'எங்கள் செயல்பாடுகள்',
+                    gal_title: 'பேக்கிங் & வாகனங்கள் புகைப்பட தொகுப்பு',
+                    gal_desc: 'மதுரை அனுப்பானடியில் உள்ள எங்கள் பயிற்சி பெற்ற குழு, பபுள் ரேப் பேக்கிங் மற்றும் மூடிய கண்டெய்னர் லாரிகளைப் பாருங்கள்.',
+                    map_title: 'அஸ்ரா பேக்கர்ஸ் & மூவர்ஸ் (ASRA)',
+                    map_desc: 'நேரடி ஆலோசனை மற்றும் முன்பதிவிற்கு மதுரை அனுப்பானடியில் உள்ள எங்கள் அலுவலகத்திற்கு வருகை தாருங்கள்.',
+                    map_btn: 'கூகுள் மேப்பில் பார்க்கவும்'
+                }
+            };
+
+            let currentLang = 'en';
+            const langToggleBtn = document.getElementById('langToggleBtn');
+            const langToggleText = document.getElementById('langToggleText');
+
+            langToggleBtn.addEventListener('click', () => {
+                currentLang = currentLang === 'en' ? 'ta' : 'en';
+                langToggleText.textContent = currentLang === 'en' ? 'தமிழ்' : 'English';
+
+                document.querySelectorAll('[data-i18n]').forEach(el => {
+                    const key = el.getAttribute('data-i18n');
+                    if (translations[currentLang][key]) {
+                        el.innerHTML = translations[currentLang][key];
+                    }
+                });
+            });
+
+            // 0.5 Color Theme Switcher Logic
+            const themeBtns = document.querySelectorAll('.theme-btn');
+            themeBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const theme = btn.getAttribute('data-theme');
+                    document.body.classList.remove('theme-emerald', 'theme-crimson');
+                    if (theme === 'emerald') document.body.classList.add('theme-emerald');
+                    if (theme === 'crimson') document.body.classList.add('theme-crimson');
+
+                    themeBtns.forEach(b => b.classList.remove('ring-2', 'ring-orange-500', 'ring-offset-1'));
+                    btn.classList.add('ring-2', 'ring-orange-500', 'ring-offset-1');
+                });
+            });
+
+            // 0.8 Gallery Category Filter Logic
+            const galFilters = document.querySelectorAll('.gal-filter');
+            const galItems = document.querySelectorAll('.gal-item');
+            galFilters.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-filter');
+                    galFilters.forEach(b => {
+                        b.classList.remove('active', 'bg-navy-900', 'text-white');
+                        b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                    });
+                    btn.classList.add('active', 'bg-navy-900', 'text-white');
+                    btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+
+                    galItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.classList.remove('hidden');
+                        } else {
+                            item.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+
+            // 1. Set Minimum Date on Shifting Date Picker to Today
+            const dateInput = document.getElementById('shiftDate');
+            if (dateInput) {
+                const today = new Date().toISOString().split('T')[0];
+                dateInput.setAttribute('min', today);
+                dateInput.value = today;
+            }
+
+            // 2. Mobile Navigation Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 3. Instant Quote Form Submission & Custom Modal
+            const quoteForm = document.getElementById('instantQuoteForm');
+            const modal = document.getElementById('confirmationModal');
+            const closeModalBtn = document.getElementById('closeModalBtn');
+
+            quoteForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const pickup = document.getElementById('pickupCity').value.trim();
+                const drop = document.getElementById('dropCity').value.trim();
+                const moveType = document.querySelector('input[name="moveType"]:checked').value;
+                const shiftDate = document.getElementById('shiftDate').value;
+                const phone = document.getElementById('phoneNumber').value.trim();
+
+                // Populate Modal Details
+                document.getElementById('modalRoute').textContent = `${pickup} → ${drop}`;
+                document.getElementById('modalType').textContent = moveType;
+                document.getElementById('modalDate').textContent = shiftDate;
+                document.getElementById('modalPhone').textContent = `+91 ${phone}`;
+
+                // Show Modal
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                quoteForm.reset();
+                if (dateInput) dateInput.value = new Date().toISOString().split('T')[0];
+            });
+
+            closeModalBtn.addEventListener('click', () => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            });
+
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                }
+            });
+
+            // 4. Interactive Cost Estimator Logic
+            const pricingMatrix = {
+                '1bhk':   { label: '1 BHK Home',     local: [4500, 7500],   intercity: [12000, 18500] },
+                '2bhk':   { label: '2 BHK Home',     local: [7000, 11500],  intercity: [18000, 27000] },
+                '3bhk':   { label: '3 BHK Home',     local: [10500, 16000], intercity: [25000, 38000] },
+                'villa':  { label: '4+ BHK / Villa', local: [16000, 25000], intercity: [36000, 55000] },
+                'office': { label: 'Office Setup',   local: [12000, 22000], intercity: [28000, 48000] },
+                'vehicle':{ label: 'Car / Bike',     local: [2500, 4500],   intercity: [6500, 13500] }
+            };
+
+            let selectedSize = '1bhk';
+            let selectedDist = 'local';
+
+            const sizeBtns = document.querySelectorAll('.size-btn');
+            const distBtns = document.querySelectorAll('.dist-btn');
+            const packingCheckbox = document.getElementById('includePacking');
+            const estimateLabel = document.getElementById('estimateLabel');
+            const estimateRange = document.getElementById('estimateRange');
+
+            function formatINR(num) {
+                return '₹' + num.toLocaleString('en-IN');
+            }
+
+            function updateEstimate() {
+                const item = pricingMatrix[selectedSize];
+                let [minPrice, maxPrice] = item[selectedDist];
+
+                // Adjust slightly if packing materials are excluded
+                if (!packingCheckbox.checked) {
+                    minPrice = Math.round(minPrice * 0.8);
+                    maxPrice = Math.round(maxPrice * 0.8);
+                }
+
+                const distText = selectedDist === 'local' ? 'Local City Shift' : 'Intercity / Domestic';
+                estimateLabel.textContent = `${item.label} • ${distText}`;
+                estimateRange.textContent = `${formatINR(minPrice)} – ${formatINR(maxPrice)}`;
+            }
+
+            sizeBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    sizeBtns.forEach(b => {
+                        b.classList.remove('active', 'border-orange-500', 'bg-orange-50', 'text-navy-900');
+                        b.classList.add('border-slate-200', 'bg-white', 'text-slate-700');
+                        b.querySelector('i').classList.replace('text-orange-500', 'text-slate-400');
+                    });
+                    btn.classList.add('active', 'border-orange-500', 'bg-orange-50', 'text-navy-900');
+                    btn.classList.remove('border-slate-200', 'bg-white', 'text-slate-700');
+                    btn.querySelector('i').classList.replace('text-slate-400', 'text-orange-500');
+
+                    selectedSize = btn.dataset.size;
+                    updateEstimate();
+                });
+            });
+
+            distBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    distBtns.forEach(b => {
+                        b.classList.remove('active', 'border-orange-500', 'bg-orange-50', 'text-navy-900');
+                        b.classList.add('border-slate-200', 'bg-white', 'text-slate-700');
+                        const iconBox = b.querySelector('div');
+                        iconBox.classList.replace('bg-orange-500', 'bg-slate-100');
+                        iconBox.classList.replace('text-white', 'text-slate-600');
+                    });
+                    btn.classList.add('active', 'border-orange-500', 'bg-orange-50', 'text-navy-900');
+                    btn.classList.remove('border-slate-200', 'bg-white', 'text-slate-700');
+                    const activeIconBox = btn.querySelector('div');
+                    activeIconBox.classList.replace('bg-slate-100', 'bg-orange-500');
+                    activeIconBox.classList.replace('text-slate-600', 'text-white');
+
+                    selectedDist = btn.dataset.dist;
+                    updateEstimate();
+                });
+            });
+
+            packingCheckbox.addEventListener('change', updateEstimate);
+        });
+    </script>
+</body>
+</html>
+```
