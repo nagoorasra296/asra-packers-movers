@@ -957,7 +957,9 @@
                 <div class="flex justify-between">
                     <span class="text-slate-500">Route:</span>
                     <span id="modalRoute" class="font-bold text-navy-900">Chennai → Bengaluru</span>
-                </div>
+                </div>   
+                </a>
+                
                 <div class="flex justify-between">
                     <span class="text-slate-500">Move Type:</span>
                     <span id="modalType" class="font-bold text-navy-900">Home Shifting</span>
@@ -966,11 +968,17 @@
                     <span class="text-slate-500">Shifting Date:</span>
                     <span id="modalDate" class="font-bold text-navy-900">2026-12-15</span>
                 </div>
-                <div class="flex justify-between">
+                                    <div class="flex justify-between">
                     <span class="text-slate-500">Contact Number:</span>
                     <span id="modalPhone" class="font-bold text-orange-600">+91 9876543210</span>
                 </div>
             </div>
+
+            <a id="sendWhatsappQuoteBtn" href="#" target="_blank" rel="noopener noreferrer"
+               class="w-full mb-3 bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-emerald-500/30 transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>Send Details on WhatsApp</span>
+            </a>
 
             <button id="closeModalBtn" class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-3 px-6 rounded-xl transition">
                 Done
@@ -1149,10 +1157,11 @@
                 });
             });
 
-            // 3. Instant Quote Form Submission & Custom Modal
+                        // 3. Instant Quote Form Submission & WhatsApp Lead Forward
             const quoteForm = document.getElementById('instantQuoteForm');
             const modal = document.getElementById('confirmationModal');
             const closeModalBtn = document.getElementById('closeModalBtn');
+            const sendWhatsappQuoteBtn = document.getElementById('sendWhatsappQuoteBtn');
 
             quoteForm.addEventListener('submit', (e) => {
                 e.preventDefault();
@@ -1163,15 +1172,30 @@
                 const shiftDate = document.getElementById('shiftDate').value;
                 const phone = document.getElementById('phoneNumber').value.trim();
 
-                // Populate Modal Details
                 document.getElementById('modalRoute').textContent = `${pickup} → ${drop}`;
                 document.getElementById('modalType').textContent = moveType;
                 document.getElementById('modalDate').textContent = shiftDate;
                 document.getElementById('modalPhone').textContent = `+91 ${phone}`;
 
-                // Show Modal
+                const waText =
+                    `Hello ASRA PACKERS & MOVERS, I need a shifting quote:\n` +
+                    `• Route: ${pickup} to ${drop}\n` +
+                    `• Move Type: ${moveType}\n` +
+                    `• Shifting Date: ${shiftDate}\n` +
+                    `• Customer Phone: +91 ${phone}`;
+
+                const waUrl = `https://wa.me/919025536577?text=${encodeURIComponent(waText)}`;
+                if (sendWhatsappQuoteBtn) {
+                    sendWhatsappQuoteBtn.href = waUrl;
+                }
+
                 modal.classList.remove('hidden');
                 modal.classList.add('flex');
+
+                setTimeout(() => {
+                    window.open(waUrl, '_blank');
+                }, 1000);
+
                 quoteForm.reset();
                 if (dateInput) dateInput.value = new Date().toISOString().split('T')[0];
             });
